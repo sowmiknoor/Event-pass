@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Design tokens from the Figma file "EventPass — Feature 1 & Feature 5" */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #4f46e5;          /* primary buttons, active tab, links */
+  --color-brand-hover: #4338ca;
+  --color-brand-soft: #eef2ff;     /* selected chip, why box, active nav */
+  --color-brand-tint: #e0e7ff;     /* avatar, tab count */
+  --color-brand-ink: #3730a3;      /* text on brand-soft */
+  --color-ink: #0f172a;            /* headings, body */
+  --color-muted: #64748b;          /* secondary text, icons */
+  --color-line: #e5e7eb;           /* borders, dividers */
+  --color-canvas: #f6f7fb;         /* page background, inputs */
+  --color-chip: #f1f5f9;           /* tags, score bar track */
+  --color-success: #059669;
+  --color-success-soft: #ecfdf5;
+  --color-warning: #d97706;
+  --color-warning-soft: #fffbeb;
+  --color-popular-soft: #fff7ed;   /* popular / featured highlight box */
+  --color-popular-ink: #9a3412;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+}

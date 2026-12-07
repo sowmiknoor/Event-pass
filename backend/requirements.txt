@@ -1,0 +1,25 @@
+# --- Web framework ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic[email]>=2.9
+pydantic-settings>=2.6
+python-multipart>=0.0.12
+
+# --- Database / ORM / migrations ---
+sqlalchemy>=2.0.36
+psycopg2-binary>=2.9.10
+alembic>=1.14
+
+# --- Auth ---
+bcrypt>=4.2
+pyjwt>=2.9
+
+# --- Algorithms / ML (scheduling, routing, similarity, forecasting) ---
+networkx>=3.4
+scikit-learn>=1.6
+numpy>=2.1
+pandas>=2.2
+
+# --- External API clients (Google Maps, Gemini, SSLCommerz) ---
+httpx>=0.27
+qrcode[pil]>=8.0
