@@ -1,0 +1,8 @@
+# Same line endings on every OS, so Windows / macOS / Linux teammates never produce
+# whole-file diffs (and the merge conflicts that come with them).
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary
